@@ -1,0 +1,1 @@
+"""Notification modules (email digest)."""

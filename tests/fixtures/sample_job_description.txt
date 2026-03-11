@@ -1,0 +1,41 @@
+Senior Data Scientist
+
+Company: LNER (London North Eastern Railway)
+Location: London / Hybrid
+Salary: £60,000 - £75,000
+
+About the Role:
+LNER is seeking an experienced Senior Data Scientist to join our Analytics team. You will work on cutting-edge projects to improve customer experience, optimize railway operations, and drive data-driven decision making across the organization.
+
+Key Responsibilities:
+• Design and implement machine learning models for predictive maintenance of railway equipment
+• Develop customer segmentation and personalization algorithms
+• Build forecasting models for passenger demand and revenue optimization
+• Collaborate with engineering teams to deploy models into production
+• Lead and mentor junior data scientists
+• Present insights to stakeholders including senior management
+
+Required Skills and Experience:
+• 5+ years of experience in data science or related field
+• Strong programming skills in Python (NumPy, Pandas, Scikit-learn)
+• Experience with deep learning frameworks (TensorFlow or PyTorch)
+• Proven track record of deploying ML models to production
+• Excellent communication and stakeholder management skills
+• Experience leading or mentoring team members
+• Knowledge of cloud platforms (AWS, GCP, or Azure)
+
+Preferred Skills:
+• Experience in transportation, logistics, or related domain
+• Knowledge of time-series analysis and forecasting
+• Experience with NLP and text analytics
+• Familiarity with MLOps practices
+
+What We Offer:
+• Competitive salary and benefits package
+• Hybrid working arrangement
+• Professional development opportunities
+• 25 days annual leave plus bank holidays
+• Free rail travel for you and your family
+• Pension scheme
+
+LNER is committed to diversity and inclusion. We welcome applications from all backgrounds.

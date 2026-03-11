@@ -1,0 +1,55 @@
+# Scraper Configuration
+# Defines search parameters for each job board
+
+scrapers:
+  reed:
+    name: "Reed.co.uk"
+    enabled: true
+    search_keywords:
+      - "Data Scientist"
+      - "AI Engineer"
+      - "AI Agent Developer"
+    locations:
+      - "Remote"
+    max_results: 50
+    delay_min: 2.0
+    delay_max: 7.0
+  
+  linkedin:
+    name: "LinkedIn Jobs"
+    enabled: true
+    search_keywords:
+      - "Data Scientist"
+      - "AI Engineer"
+      - "AI Agent Developer"
+    locations:
+      - "Remote"
+    max_results: 50
+    delay_min: 3.0
+    delay_max: 8.0
+  
+  indeed:
+    name: "Indeed UK"
+    enabled: true
+    search_keywords:
+      - "Data Scientist"
+      - "AI Engineer"
+      - "AI Agent Developer"
+    locations:
+      - "Remote"
+    max_results: 50
+    delay_min: 2.5
+    delay_max: 6.0
+  
+  totaljobs:
+    name: "Totaljobs.com"
+    enabled: true
+    search_keywords:
+      - "Data Scientist"
+      - "AI Engineer"
+      - "AI Agent Developer"
+    locations:
+      - "Remote"
+    max_results: 50
+    delay_min: 2.0
+    delay_max: 7.0
